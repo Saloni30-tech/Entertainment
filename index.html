@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Netflix Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <h1 class="logo">NETFLIX</h1>
+        <button class="signin-btn">Sign In</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Unlimited movies, TV shows and more</h1>
+            <p>Watch anywhere. Cancel anytime.</p>
+            <button class="get-started">Get Started</button>
+        </div>
+    </section>
+
+    <!-- Movie Row -->
+    <section class="row">
+        <h2>Popular on Netflix</h2>
+        <div class="row-posters">
+            <img src="data:image/jpeg;base64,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"
+                alt="">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsfp8in9ckaGMk8Hml6UWsJG-dfhvhXou8eQ&s" alt="">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk8Cc6keLgUSWd5RJaU63CWEnNDEmbuuDELg&s" alt="">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfvEeJGvkNKCGP3LGhn31r3eihyT2gZeqIyA&s" alt="">
+             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1MmIPb7cMcEblFXXNvhPliXv8Il5swTwAcQ&s" alt="">
+     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo9LidDzISDWNSWyun4c26c572tNbtZkq_SA&s" alt="">
+     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDXQ6Rji7Ie30w2b5MrccucPZM-uVM1yOynw&s" alt="">
+    
+        </div>
+    </section>
+     <section class="trends">
+        <h3>Trending Now</h3>
+        <div class="trend-poster">
+        
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Zv6x-DQ_eBjIVpxYKkNgOCg8HTNzHZQfrg&s" alt="Movie 1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdXoQK1IH282C34Vz8EzszOxxgHJXqjheJAA&s" alt="Movie 2">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQOuhYkn-XkrWveGGxRN66-DKpJemHdE0GTA&s" alt="Movie 3">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkrUrU9IP7WebMOFhCxZn2T6ZlspV1yjq4_Q&s" alt="Movie 4">
+           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqu7TSndun0juM8oGkI7-zqiY3f7Htj6MROA&s" alt="Movie 5">
+           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1lYQDMlZNuSOrz9LDIg2T5N5ufIO2__p2jQ&s" alt="Movie 6">
+           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWFuUM5hB8yprKktP6uMw4qznB7V4QIAQpbQ&s" alt="Movie 7">
+            
+
+            
+
+        </div>
+    </section>
+  <footer>
+        <p>© 2026 Netflix Clone</p>
+    </footer>
+</body>
+
+</html>
